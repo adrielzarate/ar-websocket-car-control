@@ -22,7 +22,7 @@ import * as THREE from 'three';
 import io from 'socket.io-client';
 
 const socket = io('https://192.168.1.121:3001');
-socket.on('connect', () => console.log('Conectado via HTTPS'));
+socket.on('connect', () => console.log('HTTPS connected'));
 
 const assets = {
   car: {
